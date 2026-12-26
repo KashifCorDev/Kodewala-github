@@ -1,0 +1,11 @@
+package com.kodewala.oops.rev.encapsulation;
+
+public class Driver {
+	
+	public static void main(String args[]) {
+	
+	Account acc = new Account();
+	acc.credit();
+	//acc.balance=100000;
+	}
+}
